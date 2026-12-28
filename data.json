@@ -61,7 +61,7 @@
       "soft_skills": ["Public Speaking", "Communication Skill", "Mentoring & Coaching"],
       "hard_skills": ["Environmental Education", "Training Delivery"],
       "tools": ["Greeneration Program Kit"],
-      "image": "greeneration-logo.jpg"
+      "image": "greeneration-logo.png"
     }
   ],
   "certifications": [
@@ -73,7 +73,7 @@
       "expires_display": "Seumur Hidup",
       "credential_id": "598.BIM/STF/Kb5/2023",
       "note": "Lulus dengan predikat EXCELLENT (S1 Teknik Sipil, Institut Pertanian Bogor).",
-      "images": ["bim-sertifikat.jpg", "bim-dokumentasi.jpg"]
+      "images": ["bim-sertifikat.png", "bim-dokumentasi.jpg"]
     },
     {
       "title": "TOEFL Test (Test of English Proficiency and Academic)",
@@ -83,7 +83,7 @@
       "expires_display": "7 Maret 2027",
       "credential_id": "36900/S-T/EEC/III/2025",
       "note": "Total Score: 643 (Listening: 67, Structure: 65, Reading: 61).",
-      "images": ["toefl-sertifikat.jpg"]
+      "images": ["toefl-sertifikat.png"]
     },
     {
       "title": "Evaluator Aspek Perlindungan & Pengelolaan Mutu Air (PROPER)",
@@ -141,13 +141,13 @@
         "Menyusun estimasi biaya konstruksi secara rinci (Bill of Quantities / Rencana Anggaran Biaya)."
       ],
       "images": [
-        "gh-render-depan.jpg",
-        "gh-render-atas.jpg",
-        "gh-render-roster.jpg",
-        "gh-render-interior.jpg",
-        "gh-denah-lt1.jpg",
-        "gh-denah-lt2.jpg",
-        "gh-mezzanine.jpg"
+        "gh-render-depan.png",
+        "gh-render-atas.png",
+        "gh-render-roster.png",
+        "gh-render-interior.png",
+        "gh-denah-lt1.png",
+        "gh-denah-lt2.png",
+        "gh-mezzanine.png"
       ]
     },
     {
@@ -171,7 +171,7 @@
         "Penerbit: Direktorat Pembelajaran dan Kemahasiswaan, Kemendikbudristek (1 Oktober 2022).",
         "Tim IPB: Ratna Atika Huwaida, Anthony Dwya Putra, Alfiyah Ariani, dan Muhammad Aditiya Resqiyanto."
       ],
-      "images": ["pkm-cert.jpg"]
+      "images": ["pkm-cert.png"]
     },
     {
       "title": "Juara 1 Produk/Karya Inovasi Teknologi — PIMNAS 36",
@@ -182,7 +182,7 @@
         "Nomor Sertifikat: 436/UN6.PIMNAS36/INF.6.2/2023.",
         "Tanggal: 27 – 30 November 2023 di Bale Santika Kampus Unpad Jatinangor, Sumedang."
       ],
-      "images": ["pimnas-cert.jpg"]
+      "images": ["pimnas-cert.jfif"]
     }
   ]
 }
