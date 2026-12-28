@@ -4,128 +4,185 @@
     "role": "HSE Specialist | Project Construction Specialist",
     "tagline": "Berdedikasi dalam penerapan sistem manajemen K3 (HSE), pengawasan kualitas konstruksi, serta rekayasa sipil berkelanjutan.",
     "about": "Profesional di bidang Health, Safety & Environment (HSE) dan Quality Control Konstruksi dengan pengalaman dalam implementasi HSE Management System, hazard identification, risk assessment & control, serta pengawasan kualitas pekerjaan struktur pada proyek konstruksi dan pertambangan. Berpengalaman sebagai Safety Officer di PT Multi Ardecon (Subcontractor PT PAMA – PT Berau Coal) dalam mengawasi program keselamatan bagi 80–120 pekerja per hari, menyusun dokumen HSE, melakukan inspeksi rutin, serta menjaga operasional tanpa pelanggaran mayor. Memiliki pengalaman environmental compliance di KLHK dan Quality Control konstruksi di PT Nusa Raya Cipta Tbk dengan capaian 100%.",
-    "training_note": "Menjadi speaker pelatihan pembuatan sabun dari minyak jelantah melalui penyampaian materi dan demonstrasi praktik, membimbing 30 siswa SMA Bogor dalam Salami Project melalui arahan, pendampingan, dan evaluasi kegiatan.",
+    "closing_note": "I am excited to contribute my technical skills, field experience, and passion for sustainable civil engineering to future site development projects.",
     "email": "muhammadaditiyaresqiyanto@gmail.com",
     "phone": "+6282125851546",
     "phone_display": "(+62) 821-2585-1546",
     "linkedin": "https://linkedin.com/in/aditiyares",
     "linkedin_display": "linkedin.com/in/aditiyares",
-    "cv_url": ""
+    "cv_file": "cv-aditiya.pdf"
   },
   "stats": [
-    { "value": "120+", "label": "Pekerja Diawasi / Hari" },
+    { "value": "80–120", "label": "Pekerja Diawasi / Hari" },
     { "value": "100%", "label": "Capaian Quality Control" },
-    { "value": "30", "label": "Peserta Pelatihan (Salami Project)" },
+    { "value": "19", "label": "Perusahaan Dievaluasi (PROPER)" },
     { "value": "643", "label": "Skor TOEFL (Elskill)" }
   ],
-  "skills": {
-    "soft": [
-      "Public Speaking",
-      "Communication Skill",
-      "Leadership",
-      "Teamwork",
-      "Problem Solving"
-    ],
-    "hard": [
-      "HSE Management System",
-      "HIRADC / Risk Assessment",
-      "Environmental Education",
-      "Mentoring & Coaching",
-      "Training Delivery",
-      "Project Coordination",
-      "AutoCAD & SketchUp",
-      "BIM Tekla Structures"
-    ]
-  },
+  "experiences": [
+    {
+      "org": "PT Multi Ardecon (Subcontractor PT PAMA – PT Berau Coal)",
+      "role": "Safety Officer",
+      "period": "Proyek Konstruksi & Pertambangan",
+      "summary": "Mengawasi program keselamatan bagi 80–120 pekerja per hari, menyusun dokumen HSE, melakukan inspeksi rutin, serta menjaga operasional tanpa pelanggaran mayor.",
+      "achievement": "Menjaga operasional proyek tanpa pelanggaran mayor melalui penerapan HSE Management System, hazard identification, dan risk assessment & control.",
+      "soft_skills": ["Leadership", "Communication Skill", "Problem Solving"],
+      "hard_skills": ["HSE Management System", "HIRADC", "Safety Inspection"],
+      "tools": ["Dokumen HSE & K3"],
+      "image": ""
+    },
+    {
+      "org": "Kementerian Lingkungan Hidup dan Kehutanan (KLHK)",
+      "role": "Evaluator Aspek Perlindungan & Pengelolaan Mutu Air (PROPER)",
+      "period": "4 – 10 Agustus 2025",
+      "summary": "Mendukung penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup (PROPER) periode 2024–2025.",
+      "achievement": "Berhasil melakukan evaluasi dokumen pengelolaan air limbah dari 19 perusahaan industri dengan tingkat ketelitian tinggi dalam mendukung penilaian PROPER.",
+      "soft_skills": ["Analytical Thinking", "Attention to Detail", "Problem Solving", "Communication Skill", "Time Management"],
+      "hard_skills": ["Environmental Compliance", "Wastewater Management", "Document Evaluation & Validation", "Technical Reporting", "Data Analysis"],
+      "tools": ["Google Drive", "Spreadsheet / Reporting"],
+      "image": "klhk-proper-cert.jpg"
+    },
+    {
+      "org": "PT Nusa Raya Cipta Tbk",
+      "role": "Quality Control Konstruksi",
+      "period": "Proyek Konstruksi",
+      "summary": "Melakukan pengawasan kualitas pekerjaan struktur pada proyek konstruksi untuk memastikan kesesuaian dengan spesifikasi teknis.",
+      "achievement": "Mencapai 100% pemenuhan target Quality Control pekerjaan struktur.",
+      "soft_skills": ["Attention to Detail", "Teamwork", "Time Management"],
+      "hard_skills": ["Quality Control Konstruksi", "Pengawasan Pekerjaan Struktur"],
+      "tools": ["AutoCAD", "Checklist QC"],
+      "image": ""
+    },
+    {
+      "org": "Greeneration Foundation",
+      "role": "Mentor & Guest Speaker – Seasonal",
+      "period": "Januari 2025 – Juli 2025",
+      "summary": "Berperan sebagai pembicara dan mentor dalam program edukasi lingkungan.",
+      "achievement": "Menyampaikan materi lingkungan dan mendampingi peserta selama periode program Januari – Juli 2025.",
+      "soft_skills": ["Public Speaking", "Communication Skill", "Mentoring & Coaching"],
+      "hard_skills": ["Environmental Education", "Training Delivery"],
+      "tools": ["Greeneration Program Kit"],
+      "image": "greeneration-logo.jpg"
+    }
+  ],
   "certifications": [
     {
-      "title": "Building Information Modelling with Tekla Structures",
-      "issuer": "Trimble Inc. & PUPR (Balai Jasa Konstruksi Wilayah III Jakarta)",
-      "issued": "2023-08",
-      "issued_display": "Agustus 2023",
+      "title": "Building Information Modelling (BIM) with Tekla Structures",
+      "issuer": "Trimble Inc. & Kementerian PUPR (Balai Jasa Konstruksi Wilayah III Jakarta)",
+      "issued": "26 Agustus – 16 September 2023",
       "expires": null,
       "expires_display": "Seumur Hidup",
       "credential_id": "598.BIM/STF/Kb5/2023",
-      "note": "Lulus dengan predikat EXCELLENT"
+      "note": "Lulus dengan predikat EXCELLENT (S1 Teknik Sipil, Institut Pertanian Bogor).",
+      "images": ["bim-sertifikat.jpg", "bim-dokumentasi.jpg"]
     },
     {
       "title": "TOEFL Test (Test of English Proficiency and Academic)",
       "issuer": "Elskill English Course",
-      "issued": "2025-03",
-      "issued_display": "Maret 2025",
+      "issued": "7 Maret 2025",
       "expires": "2027-03-07",
       "expires_display": "7 Maret 2027",
       "credential_id": "36900/S-T/EEC/III/2025",
-      "note": "Skor Total: 643 (Listening 67, Structure 65, Reading 61)"
+      "note": "Total Score: 643 (Listening: 67, Structure: 65, Reading: 61).",
+      "images": ["toefl-sertifikat.jpg"]
     },
     {
-      "title": "Sertifikasi Kompetensi K3 / HSE (KMPD, Project, Maintenance)",
-      "issuer": "Program K3 Pertambangan & Konstruksi",
-      "issued": "2025-09",
-      "issued_display": "September – Oktober 2025",
-      "expires": "2026-10-25",
-      "expires_display": "2026",
-      "credential_id": "Terdaftar (Multiple)",
-      "note": "Mencakup Izin Bekerja di Ketinggian, Pekerjaan Panas, Pengangkatan Material, First Aid, dan Self Evacuation"
+      "title": "Evaluator Aspek Perlindungan & Pengelolaan Mutu Air (PROPER)",
+      "issuer": "Kementerian Lingkungan Hidup / BPLH RI (Deputi Pengendalian Pencemaran & Kerusakan Lingkungan)",
+      "issued": "4 – 10 Agustus 2025",
+      "expires": null,
+      "expires_display": "Periode 2024–2025",
+      "credential_id": "Dr. Rasio Ridho Sani, M.Com, MPM.",
+      "note": "Program Penilaian Peringkat Kinerja Perusahaan Dalam Pengelolaan Lingkungan Hidup.",
+      "images": ["klhk-proper-cert.jpg"]
     }
   ],
+  "k3_competencies": [
+    { "name": "Sertifikat Kelompok Materi Pelatihan Dasar (KMPD) 2025 - Refresh", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KPO Maintenance 2025", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KPO Project 2025", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat Orientasi Pengawas Baru Program", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Okt 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KMK3P Izin Bekerja di Ketinggian 2025 - Baru", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KMK3P Izin Pekerjaan Panas 2025 - Baru", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KMK3P Izin Pengangkatan & Pengangkutan Material 2025 - Baru", "code": "Terdaftar (2025)", "issued": "Sep 2025", "expires": "Sep 2026", "status": "AKTIF" },
+    { "name": "Sertifikat KPO Safety Refresh 2025", "code": "Terdaftar (2025)", "issued": "Okt 2025", "expires": "Okt 2026", "status": "AKTIF" },
+    { "name": "Sertifikat Survey SML Foreman Group Leader", "code": "Terdaftar (2025)", "issued": "Okt 2025", "expires": "Okt 2026", "status": "AKTIF" },
+    { "name": "Sertifikat Pelatihan Pertolongan Pertama Gawat Darurat (First Aid)", "code": "Terdaftar (2025)", "issued": "Okt 2025", "expires": "Okt 2026", "status": "AKTIF" },
+    { "name": "Sertifikat Pelatihan Self Evacuation - Bekerja di Ketinggian", "code": "Terdaftar (2025)", "issued": "Okt 2025", "expires": "Okt 2026", "status": "AKTIF" }
+  ],
   "projects": [
+    {
+      "title": "Technical Drawing — Pengolahan Limbah Cair & 3D Modeling",
+      "category": "Technical Drawing",
+      "year": "2021 – 2025",
+      "summary": "Kumpulan gambar teknik Departemen Teknik Sipil dan Lingkungan IPB: potongan galian pipa, manhole silinder, peta jaringan air limbah, dan pemodelan 3D SketchUp Pro.",
+      "details": [
+        "Gambar Potongan Kedalaman Galian Pipa (Skala 1:50, Satuan mm) untuk berbagai diameter pipa.",
+        "Gambar Denah dan Potongan Manhole Silinder (Skala 1:250, Satuan m).",
+        "Peta Aliran Pipa Air Limbah Kota Asmaral (Skala 1:250) dan Peta Jaringan Kawasan (Skala 1:15.000).",
+        "Pemodelan 3D & Denah Rumah Tinggal menggunakan SketchUp Pro 2022."
+      ],
+      "images": [
+        "td-galian-pipa.jpg",
+        "td-manhole.jpg",
+        "td-peta-jaringan.jpg",
+        "td-peta-asmaral.jpg",
+        "td-sketchup-denah.jpg",
+        "td-sketchup-3d.jpg"
+      ]
+    },
     {
       "title": "Green Harmony — House Design Project",
       "category": "Green Building",
       "year": "2024",
-      "summary": "Desain hunian dua lantai dengan konsep green building untuk efisiensi energi dan keberlanjutan lingkungan.",
+      "summary": "Mengembangkan desain rumah dua lantai + mezzanine yang mengintegrasikan konsep green building untuk efisiensi energi dan keberlanjutan lingkungan.",
       "details": [
-        "Merancang hunian 2 lantai + mezzanine dengan integrasi panel surya, bukaan void, balkon, dan pagar roster untuk sirkulasi udara alami.",
-        "Menyusun denah teknis lengkap (Lantai 1, Lantai 2, dan Mezzanine) beserta visualisasi 3D.",
+        "Merancang hunian dengan prinsip green building: panel surya, bukaan void, balkon, dan pagar roster untuk pencahayaan & sirkulasi udara alami.",
+        "Menyusun denah teknis lengkap (Lantai 1, Lantai 2, dan Mezzanine) beserta visualisasi 3D eksterior & interior.",
         "Menyusun estimasi biaya konstruksi secara rinci (Bill of Quantities / Rencana Anggaran Biaya)."
       ],
-      "image": ""
-    },
-    {
-      "title": "Technical Drawing — Pengolahan Limbah Cair & 3D Modeling",
-      "category": "Technical Drawing",
-      "year": "2021-2025",
-      "summary": "Kumpulan gambar teknik jaringan pipa air limbah, potongan manhole silinder, dan pemodelan 3D bangunan.",
-      "details": [
-        "Gambar potongan kedalaman galian pipa (skala 1:50) untuk berbagai diameter pipa.",
-        "Gambar denah, tampak samping, dan potongan manhole silinder lengkap dengan detail konstruksi.",
-        "Peta jaringan aliran pipa air limbah skala 1:15.000 dan pemodelan 3D rumah tinggal menggunakan SketchUp Pro."
-      ],
-      "image": ""
+      "images": [
+        "gh-render-depan.jpg",
+        "gh-render-atas.jpg",
+        "gh-render-roster.jpg",
+        "gh-render-interior.jpg",
+        "gh-denah-lt1.jpg",
+        "gh-denah-lt2.jpg",
+        "gh-mezzanine.jpg"
+      ]
     },
     {
       "title": "Optimization of Vetiver Grass for Erosion Control",
       "category": "Riset & Inovasi",
       "year": "2025",
-      "summary": "Penelitian skripsi mengenai pemanfaatan rumput vetiver berdasarkan erodibilitas tanah dan potensi serapan CO₂.",
+      "summary": "Penelitian skripsi (Undergraduate thesis research) mengenai optimasi rumput vetiver berdasarkan erodibilitas tanah dan potensi serapan CO₂.",
       "details": [
-        "Menganalisis efektivitas Vetiver Grass untuk pengendalian erosi lereng/tanah.",
-        "Mengukur potensi penyerapan karbon (CO₂) sebagai solusi rekayasa sipil berbasis lingkungan."
+        "Menganalisis pemanfaatan Vetiver Grass untuk pengendalian erosi tanah.",
+        "Mengkaji potensi penyerapan karbon (CO₂) sebagai pendekatan rekayasa sipil berkelanjutan."
       ],
-      "image": ""
+      "images": []
     },
     {
       "title": "Construire: Aplikasi Konstruksi Berbasis Digital (PKM-K)",
       "category": "Riset & Inovasi",
       "year": "2022",
-      "summary": "Peraih Pendanaan Program Kreativitas Mahasiswa (PKM) bidang Kewirausahaan dari Dikti 2022.",
+      "summary": "Peraih Pendanaan Program Kreativitas Mahasiswa (PKM) bidang Kewirausahaan dari Dikti (Oktober 2022).",
       "details": [
-        "Nomor Sertifikat: 6891/E2/DT.01.00/2022 dari Direktorat Pembelajaran dan Kemahasiswaan.",
-        "Mengembangkan konsep aplikasi konstruksi digital bersama tim dari Institut Pertanian Bogor."
+        "Nomor Sertifikat: 6891/E2/DT.01.00/2022.",
+        "Penerbit: Direktorat Pembelajaran dan Kemahasiswaan, Kemendikbudristek (1 Oktober 2022).",
+        "Tim IPB: Ratna Atika Huwaida, Anthony Dwya Putra, Alfiyah Ariani, dan Muhammad Aditiya Resqiyanto."
       ],
-      "image": ""
+      "images": ["pkm-cert.jpg"]
     },
     {
       "title": "Juara 1 Produk/Karya Inovasi Teknologi — PIMNAS 36",
       "category": "Riset & Inovasi",
       "year": "2023",
-      "summary": "Meraih Juara 1 pada kegiatan Non-PIMNAS dalam rangkaian Pekan Ilmiah Mahasiswa Nasional 36.",
+      "summary": "Institut Pertanian Bogor meraih Juara 1 pada kegiatan Non-PIMNAS dalam rangkaian Pekan Ilmiah Mahasiswa Nasional (PIMNAS) 36.",
       "details": [
         "Nomor Sertifikat: 436/UN6.PIMNAS36/INF.6.2/2023.",
-        "Diselenggarakan di Bale Santika Kampus Unpad Jatinangor Sumedang, 27–30 November 2023."
+        "Tanggal: 27 – 30 November 2023 di Bale Santika Kampus Unpad Jatinangor, Sumedang."
       ],
-      "image": ""
+      "images": ["pimnas-cert.jpg"]
     }
   ]
 }
