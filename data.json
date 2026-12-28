@@ -1,0 +1,131 @@
+{
+  "profile": {
+    "name": "Muhammad Aditiya Resqiyanto",
+    "role": "HSE Specialist | Project Construction Specialist",
+    "tagline": "Berdedikasi dalam penerapan sistem manajemen K3 (HSE), pengawasan kualitas konstruksi, serta rekayasa sipil berkelanjutan.",
+    "about": "Profesional di bidang Health, Safety & Environment (HSE) dan Quality Control Konstruksi dengan pengalaman dalam implementasi HSE Management System, hazard identification, risk assessment & control, serta pengawasan kualitas pekerjaan struktur pada proyek konstruksi dan pertambangan. Berpengalaman sebagai Safety Officer di PT Multi Ardecon (Subcontractor PT PAMA – PT Berau Coal) dalam mengawasi program keselamatan bagi 80–120 pekerja per hari, menyusun dokumen HSE, melakukan inspeksi rutin, serta menjaga operasional tanpa pelanggaran mayor. Memiliki pengalaman environmental compliance di KLHK dan Quality Control konstruksi di PT Nusa Raya Cipta Tbk dengan capaian 100%.",
+    "training_note": "Menjadi speaker pelatihan pembuatan sabun dari minyak jelantah melalui penyampaian materi dan demonstrasi praktik, membimbing 30 siswa SMA Bogor dalam Salami Project melalui arahan, pendampingan, dan evaluasi kegiatan.",
+    "email": "muhammadaditiyaresqiyanto@gmail.com",
+    "phone": "+6282125851546",
+    "phone_display": "(+62) 821-2585-1546",
+    "linkedin": "https://linkedin.com/in/aditiyares",
+    "linkedin_display": "linkedin.com/in/aditiyares",
+    "cv_url": ""
+  },
+  "stats": [
+    { "value": "120+", "label": "Pekerja Diawasi / Hari" },
+    { "value": "100%", "label": "Capaian Quality Control" },
+    { "value": "30", "label": "Peserta Pelatihan (Salami Project)" },
+    { "value": "643", "label": "Skor TOEFL (Elskill)" }
+  ],
+  "skills": {
+    "soft": [
+      "Public Speaking",
+      "Communication Skill",
+      "Leadership",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "hard": [
+      "HSE Management System",
+      "HIRADC / Risk Assessment",
+      "Environmental Education",
+      "Mentoring & Coaching",
+      "Training Delivery",
+      "Project Coordination",
+      "AutoCAD & SketchUp",
+      "BIM Tekla Structures"
+    ]
+  },
+  "certifications": [
+    {
+      "title": "Building Information Modelling with Tekla Structures",
+      "issuer": "Trimble Inc. & PUPR (Balai Jasa Konstruksi Wilayah III Jakarta)",
+      "issued": "2023-08",
+      "issued_display": "Agustus 2023",
+      "expires": null,
+      "expires_display": "Seumur Hidup",
+      "credential_id": "598.BIM/STF/Kb5/2023",
+      "note": "Lulus dengan predikat EXCELLENT"
+    },
+    {
+      "title": "TOEFL Test (Test of English Proficiency and Academic)",
+      "issuer": "Elskill English Course",
+      "issued": "2025-03",
+      "issued_display": "Maret 2025",
+      "expires": "2027-03-07",
+      "expires_display": "7 Maret 2027",
+      "credential_id": "36900/S-T/EEC/III/2025",
+      "note": "Skor Total: 643 (Listening 67, Structure 65, Reading 61)"
+    },
+    {
+      "title": "Sertifikasi Kompetensi K3 / HSE (KMPD, Project, Maintenance)",
+      "issuer": "Program K3 Pertambangan & Konstruksi",
+      "issued": "2025-09",
+      "issued_display": "September – Oktober 2025",
+      "expires": "2026-10-25",
+      "expires_display": "2026",
+      "credential_id": "Terdaftar (Multiple)",
+      "note": "Mencakup Izin Bekerja di Ketinggian, Pekerjaan Panas, Pengangkatan Material, First Aid, dan Self Evacuation"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Green Harmony — House Design Project",
+      "category": "Green Building",
+      "year": "2024",
+      "summary": "Desain hunian dua lantai dengan konsep green building untuk efisiensi energi dan keberlanjutan lingkungan.",
+      "details": [
+        "Merancang hunian 2 lantai + mezzanine dengan integrasi panel surya, bukaan void, balkon, dan pagar roster untuk sirkulasi udara alami.",
+        "Menyusun denah teknis lengkap (Lantai 1, Lantai 2, dan Mezzanine) beserta visualisasi 3D.",
+        "Menyusun estimasi biaya konstruksi secara rinci (Bill of Quantities / Rencana Anggaran Biaya)."
+      ],
+      "image": ""
+    },
+    {
+      "title": "Technical Drawing — Pengolahan Limbah Cair & 3D Modeling",
+      "category": "Technical Drawing",
+      "year": "2021-2025",
+      "summary": "Kumpulan gambar teknik jaringan pipa air limbah, potongan manhole silinder, dan pemodelan 3D bangunan.",
+      "details": [
+        "Gambar potongan kedalaman galian pipa (skala 1:50) untuk berbagai diameter pipa.",
+        "Gambar denah, tampak samping, dan potongan manhole silinder lengkap dengan detail konstruksi.",
+        "Peta jaringan aliran pipa air limbah skala 1:15.000 dan pemodelan 3D rumah tinggal menggunakan SketchUp Pro."
+      ],
+      "image": ""
+    },
+    {
+      "title": "Optimization of Vetiver Grass for Erosion Control",
+      "category": "Riset & Inovasi",
+      "year": "2025",
+      "summary": "Penelitian skripsi mengenai pemanfaatan rumput vetiver berdasarkan erodibilitas tanah dan potensi serapan CO₂.",
+      "details": [
+        "Menganalisis efektivitas Vetiver Grass untuk pengendalian erosi lereng/tanah.",
+        "Mengukur potensi penyerapan karbon (CO₂) sebagai solusi rekayasa sipil berbasis lingkungan."
+      ],
+      "image": ""
+    },
+    {
+      "title": "Construire: Aplikasi Konstruksi Berbasis Digital (PKM-K)",
+      "category": "Riset & Inovasi",
+      "year": "2022",
+      "summary": "Peraih Pendanaan Program Kreativitas Mahasiswa (PKM) bidang Kewirausahaan dari Dikti 2022.",
+      "details": [
+        "Nomor Sertifikat: 6891/E2/DT.01.00/2022 dari Direktorat Pembelajaran dan Kemahasiswaan.",
+        "Mengembangkan konsep aplikasi konstruksi digital bersama tim dari Institut Pertanian Bogor."
+      ],
+      "image": ""
+    },
+    {
+      "title": "Juara 1 Produk/Karya Inovasi Teknologi — PIMNAS 36",
+      "category": "Riset & Inovasi",
+      "year": "2023",
+      "summary": "Meraih Juara 1 pada kegiatan Non-PIMNAS dalam rangkaian Pekan Ilmiah Mahasiswa Nasional 36.",
+      "details": [
+        "Nomor Sertifikat: 436/UN6.PIMNAS36/INF.6.2/2023.",
+        "Diselenggarakan di Bale Santika Kampus Unpad Jatinangor Sumedang, 27–30 November 2023."
+      ],
+      "image": ""
+    }
+  ]
+}
