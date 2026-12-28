@@ -3,309 +3,384 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Aditiya Resqiyanto — Portofolio HSE & Konstruksi</title>
+  <title>Muhammad Aditiya Resqiyanto — HSE & Construction Specialist</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #ffffff;
-      color: #0f172a;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
       overflow-x: hidden;
     }
-    .soft-blob {
-      position: fixed;
-      border-radius: 9999px;
-      filter: blur(90px);
-      z-index: -1;
+    .hero-accent {
+      position: absolute;
+      top: -120px;
+      left: -120px;
+      width: 460px;
+      height: 460px;
+      background: radial-gradient(circle, rgba(96,165,250,0.32) 0%, rgba(255,255,255,0) 70%);
       pointer-events: none;
-      opacity: 0.45;
+      z-index: 0;
     }
-    .glass-card {
-      background: rgba(255, 255, 255, 0.85);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(59, 130, 246, 0.14);
+    .fluid-h1 {
+      font-size: clamp(2rem, 5vw, 3.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+    }
+    .tap-target {
+      min-height: 44px;
+      min-width: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
   </style>
 </head>
-<body class="antialiased selection:bg-blue-200 selection:text-blue-900">
+<body class="antialiased selection:bg-blue-100 selection:text-blue-900">
 
-  <!-- Aksen gradasi biru lembut seperti di PDF -->
-  <div class="soft-blob w-[420px] h-[420px] bg-blue-400 top-[-80px] left-[-100px]"></div>
-  <div class="soft-blob w-[380px] h-[380px] bg-sky-300 top-[40%] right-[-120px]"></div>
-  <div class="soft-blob w-[320px] h-[320px] bg-blue-300 bottom-[-60px] left-[20%]"></div>
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-slate-100">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#top" class="font-extrabold tracking-tight text-slate-900 text-lg">
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/95 border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-extrabold tracking-tight text-slate-900 text-lg tap-target px-1">
         ADITIYA<span class="text-blue-600">.</span>
       </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
-        <a href="#tentang" class="hover:text-blue-600 transition">Tentang</a>
-        <a href="#sertifikasi" class="hover:text-blue-600 transition">Sertifikasi</a>
-        <a href="#proyek" class="hover:text-blue-600 transition">Proyek</a>
-        <a href="#kontak" class="px-4 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition">Kontak</a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#pengalaman" class="hover:text-blue-600 transition tap-target">Pengalaman</a>
+        <a href="#sertifikasi" class="hover:text-blue-600 transition tap-target">Sertifikasi</a>
+        <a href="#kompetensi-k3" class="hover:text-blue-600 transition tap-target">Kompetensi K3</a>
+        <a href="#proyek" class="hover:text-blue-600 transition tap-target">Proyek</a>
+        <a href="#kontak" class="px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition tap-target">Kontak</a>
       </nav>
+      <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden px-3 py-2 rounded-lg border border-slate-200 text-sm font-semibold text-slate-700 tap-target">
+        Menu
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1">
+      <a href="#pengalaman" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Pengalaman</a>
+      <a href="#sertifikasi" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Sertifikasi</a>
+      <a href="#kompetensi-k3" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Kompetensi K3</a>
+      <a href="#proyek" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-50">Proyek</a>
+      <a href="#kontak" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-blue-600 bg-blue-50">Kontak</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="top" class="relative pt-20 pb-24 px-5 overflow-hidden">
-    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10 items-center relative z-10">
-      <div class="md:col-span-8">
-        <span class="inline-block px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold tracking-wider uppercase mb-5 border border-blue-100">
-          Portofolio Profesional
-        </span>
-        <h1 id="profile-name" class="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
-          Muhammad Aditiya Resqiyanto
-        </h1>
-        <p id="profile-role" class="mt-3 text-lg md:text-xl font-semibold text-blue-600"></p>
-        <p id="profile-tagline" class="mt-4 text-slate-600 max-w-2xl leading-relaxed"></p>
-        <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#proyek" class="px-6 py-3 rounded-full bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700 shadow-lg shadow-blue-600/20 transition">
-            Lihat Proyek
-          </a>
-          <a id="btn-wa" href="#" target="_blank" class="px-6 py-3 rounded-full bg-white text-slate-800 border border-slate-200 font-semibold text-sm hover:border-blue-400 hover:text-blue-600 transition">
-            Hubungi via WhatsApp
-          </a>
-          <a id="btn-cv" href="#" target="_blank" class="hidden px-6 py-3 rounded-full bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition">
-            Unduh CV (PDF)
-          </a>
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-100">
+      <div class="hero-accent"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-12 md:pt-24 md:pb-20 relative z-10 grid md:grid-cols-12 gap-10 items-end">
+        <div class="md:col-span-8">
+          <h1 id="profile-name" class="fluid-h1 font-extrabold text-slate-900">
+            Muhammad Aditiya Resqiyanto
+          </h1>
+          <p id="profile-role" class="mt-3 text-base sm:text-lg font-bold text-blue-600"></p>
+          <p id="profile-tagline" class="mt-4 text-slate-600 max-w-2xl leading-relaxed text-sm sm:text-base"></p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="#proyek" class="px-5 py-3 rounded-lg bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700 transition tap-target">
+              Lihat Proyek
+            </a>
+            <a id="btn-cv" href="cv-aditiya.pdf" download class="px-5 py-3 rounded-lg bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition tap-target">
+              Unduh CV (PDF)
+            </a>
+            <a id="btn-wa" href="#" target="_blank" rel="noopener" class="px-5 py-3 rounded-lg border border-slate-300 text-slate-800 font-semibold text-sm hover:border-blue-500 hover:text-blue-600 transition tap-target">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="md:col-span-4 grid grid-cols-2 gap-3" id="stats-container"></div>
+      </div>
+
+      <!-- Wave Motif dari Dokumen Asli -->
+      <svg class="w-full h-12 sm:h-20 text-blue-500/25 block" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 72C240 118 480 18 720 62C960 106 1200 22 1440 72" stroke="currentColor" stroke-width="2" />
+        <path d="M0 88C240 134 480 34 720 78C960 122 1200 38 1440 88" stroke="currentColor" stroke-width="1.25" />
+      </svg>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section class="py-12 md:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-12 gap-6 md:gap-12 items-start">
+        <div class="md:col-span-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Tentang Saya</h2>
+        </div>
+        <div class="md:col-span-8">
+          <p id="profile-about" class="text-slate-700 leading-relaxed text-sm sm:text-base"></p>
         </div>
       </div>
-      <div class="md:col-span-4 grid grid-cols-2 gap-4" id="stats-container"></div>
-    </div>
+    </section>
 
-    <!-- Elemen Garis Gelombang (SVG Wave) -->
-    <svg class="w-full h-16 md:h-24 mt-14 text-blue-500/20" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
-      <path d="M0 70C240 120 480 10 720 60C960 110 1200 20 1440 70" stroke="currentColor" stroke-width="2" />
-      <path d="M0 85C240 135 480 25 720 75C960 125 1200 35 1440 85" stroke="currentColor" stroke-width="1.5" />
-      <path d="M0 100C240 150 480 40 720 90C960 140 1200 50 1440 100" stroke="currentColor" stroke-width="1" />
-    </svg>
-  </section>
-
-  <!-- Tentang Saya & Keahlian -->
-  <section id="tentang" class="py-16 px-5">
-    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-8">
-      <div class="md:col-span-7 glass-card rounded-3xl p-8 shadow-sm">
-        <h2 class="text-2xl font-bold text-slate-900 mb-4">Tentang Saya</h2>
-        <p id="profile-about" class="text-slate-600 leading-relaxed mb-4"></p>
-        <p id="profile-training" class="text-slate-600 leading-relaxed text-sm border-l-4 border-blue-500 pl-4 py-1 bg-blue-50/50 rounded-r-xl"></p>
+    <!-- Pengalaman Kerja (Timeline Editorial) -->
+    <section id="pengalaman" class="py-12 md:py-20 px-4 sm:px-6 bg-slate-50/70 border-y border-slate-100">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-8 md:mb-10">Pengalaman Kerja</h2>
+        <div id="experience-container" class="space-y-8"></div>
       </div>
-      <div class="md:col-span-5 glass-card rounded-3xl p-8 shadow-sm flex flex-col justify-between">
-        <div>
-          <h3 class="text-lg font-bold text-slate-900 mb-3">Hard Skills</h3>
-          <div id="hard-skills" class="flex flex-wrap gap-2 mb-6"></div>
-          <h3 class="text-lg font-bold text-slate-900 mb-3">Soft Skills</h3>
-          <div id="soft-skills" class="flex flex-wrap gap-2"></div>
+    </section>
+
+    <!-- Sertifikasi Utama -->
+    <section id="sertifikasi" class="py-12 md:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Sertifikasi & Lisensi</h2>
+      <p class="text-slate-500 text-sm mb-8">Status masa berlaku dihitung otomatis berdasarkan tanggal hari ini.</p>
+      <div id="certs-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Tabel Interaktif Kompetensi K3 -->
+    <section id="kompetensi-k3" class="py-12 md:py-20 px-4 sm:px-6 bg-slate-50/70 border-y border-slate-100">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Daftar Kompetensi K3 / HSE</h2>
+            <p class="text-slate-500 text-sm mt-1">Gunakan kotak pencarian untuk menyaring daftar sertifikasi K3.</p>
+          </div>
+          <input id="k3-search" type="search" placeholder="Cari kompetensi K3..." class="w-full sm:w-72 px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-blue-500 tap-target" />
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl overflow-x-auto">
+          <table class="w-full text-left text-sm min-w-[640px]">
+            <thead class="bg-blue-600 text-white text-xs uppercase tracking-wider">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Nama Kompetensi / Sertifikat</th>
+                <th class="px-4 py-3 font-semibold">Tanggal Terbit</th>
+                <th class="px-4 py-3 font-semibold">Berlaku s/d</th>
+                <th class="px-4 py-3 font-semibold">Status</th>
+              </tr>
+            </thead>
+            <tbody id="k3-tbody" class="divide-y divide-slate-100 text-slate-700"></tbody>
+          </table>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Sertifikasi -->
-  <section id="sertifikasi" class="py-16 px-5">
-    <div class="max-w-6xl mx-auto">
-      <div class="mb-8">
-        <h2 class="text-3xl font-extrabold text-slate-900">Sertifikasi & Lisensi</h2>
-        <p class="text-slate-500 mt-1">Status aktif/kedaluwarsa diperbarui secara otomatis berdasarkan tanggal berlaku.</p>
-      </div>
-      <div id="certs-container" class="grid md:grid-cols-3 gap-6"></div>
-    </div>
-  </section>
-
-  <!-- Proyek -->
-  <section id="proyek" class="py-16 px-5">
-    <div class="max-w-6xl mx-auto">
+    <!-- Proyek & Penelitian -->
+    <section id="proyek" class="py-12 md:py-20 px-4 sm:px-6 max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
-          <h2 class="text-3xl font-extrabold text-slate-900">Proyek & Penelitian</h2>
-          <p class="text-slate-500 mt-1">Klik salah satu kartu untuk melihat detail lengkap.</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Proyek & Penelitian</h2>
+          <p class="text-slate-500 text-sm mt-1">Klik salah satu proyek untuk melihat rincian dan galeri gambar.</p>
         </div>
         <div id="project-filters" class="flex flex-wrap gap-2"></div>
       </div>
-      <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    </div>
-  </section>
+      <div id="projects-container" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
 
-  <!-- Kontak -->
-  <footer id="kontak" class="py-20 px-5 mt-12 border-t border-slate-100 bg-slate-50/70">
+  <!-- Footer / Kontak -->
+  <footer id="kontak" class="py-16 px-4 sm:px-6 border-t border-slate-200 bg-white">
     <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-3xl font-extrabold text-slate-900">Mari Berkolaborasi</h2>
-      <p class="mt-3 text-slate-600 max-w-xl mx-auto">
-        Saya antusias untuk berkontribusi dengan keterampilan teknis, pengalaman lapangan, dan minat pada rekayasa sipil berkelanjutan untuk proyek pengembangan lahan di masa depan.
-      </p>
-      <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm font-semibold">
-        <a id="contact-email" href="#" class="px-5 py-3 rounded-full bg-white border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition"></a>
-        <a id="contact-linkedin" href="#" target="_blank" class="px-5 py-3 rounded-full bg-white border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition"></a>
-        <a id="contact-phone" href="#" target="_blank" class="px-5 py-3 rounded-full bg-white border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition"></a>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Thank You</h2>
+      <p id="closing-note" class="mt-3 text-slate-600 text-sm sm:text-base max-w-xl mx-auto leading-relaxed"></p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3 text-sm font-semibold">
+        <a id="contact-email" href="#" class="px-4 py-2.5 rounded-lg border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition tap-target"></a>
+        <a id="contact-linkedin" href="#" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-lg border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition tap-target"></a>
+        <a id="contact-phone" href="#" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-lg border border-slate-200 hover:border-blue-500 hover:text-blue-600 transition tap-target"></a>
       </div>
-      <p class="mt-12 text-xs text-slate-400">© <span id="year-now"></span> Muhammad Aditiya Resqiyanto. Dibangun & di-deploy gratis dengan GitHub + Cloudflare Pages.</p>
+      <p class="mt-10 text-xs text-slate-400">© <span id="year-now"></span> Muhammad Aditiya Resqiyanto.</p>
     </div>
   </footer>
 
   <!-- Modal Detail Proyek -->
-  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 md:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-      <button id="close-modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold">✕</button>
-      <span id="modal-category" class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold mb-3"></span>
-      <h3 id="modal-title" class="text-2xl font-extrabold text-slate-900"></h3>
-      <p id="modal-year" class="text-sm text-slate-500 mt-1 mb-4"></p>
-      <img id="modal-image" src="" alt="" class="hidden w-full rounded-2xl mb-5 border border-slate-100 object-cover max-h-80" />
-      <p id="modal-summary" class="text-slate-700 leading-relaxed mb-4"></p>
-      <ul id="modal-details" class="space-y-2 list-disc list-inside text-sm text-slate-600"></ul>
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-2xl max-w-3xl w-full p-5 sm:p-8 shadow-xl relative max-h-[90vh] overflow-y-auto">
+      <button id="close-modal" aria-label="Tutup modal" class="absolute top-4 right-4 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold tap-target">✕</button>
+      <div id="modal-category" class="text-xs font-bold uppercase tracking-wider text-blue-600 mb-1"></div>
+      <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 pr-10"></h3>
+      <p id="modal-year" class="text-xs text-slate-500 mt-1 mb-4"></p>
+      <p id="modal-summary" class="text-sm text-slate-700 leading-relaxed mb-4"></p>
+      <ul id="modal-details" class="space-y-1.5 list-disc list-inside text-sm text-slate-600 mb-6"></ul>
+      <div id="modal-gallery" class="grid sm:grid-cols-2 gap-3"></div>
     </div>
   </div>
 
   <script>
     document.getElementById('year-now').textContent = new Date().getFullYear();
 
+    // Mobile menu
+    const menuBtn = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      const open = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
     let allProjects = [];
+    let allK3 = [];
     let activeCategory = 'Semua';
 
     async function loadPortfolio() {
-      try {
-        const res = await fetch('data.json');
-        const data = await res.json();
+      const res = await fetch('data.json');
+      const data = await res.json();
 
-        // Profile
-        document.getElementById('profile-name').textContent = data.profile.name;
-        document.getElementById('profile-role').textContent = data.profile.role;
-        document.getElementById('profile-tagline').textContent = data.profile.tagline;
-        document.getElementById('profile-about').textContent = data.profile.about;
-        document.getElementById('profile-training').textContent = data.profile.training_note;
+      // Profile
+      document.getElementById('profile-name').textContent = data.profile.name;
+      document.getElementById('profile-role').textContent = data.profile.role;
+      document.getElementById('profile-tagline').textContent = data.profile.tagline;
+      document.getElementById('profile-about').textContent = data.profile.about;
+      document.getElementById('closing-note').textContent = data.profile.closing_note;
+      document.getElementById('btn-cv').href = data.profile.cv_file || 'cv-aditiya.pdf';
 
-        const cleanPhone = data.profile.phone.replace(/[^0-9]/g, '');
-        document.getElementById('btn-wa').href = `https://wa.me/${cleanPhone}`;
-        document.getElementById('contact-phone').href = `https://wa.me/${cleanPhone}`;
-        document.getElementById('contact-phone').textContent = data.profile.phone_display;
+      const cleanPhone = data.profile.phone.replace(/[^0-9]/g, '');
+      document.getElementById('btn-wa').href = `https://wa.me/${cleanPhone}`;
+      document.getElementById('contact-phone').href = `https://wa.me/${cleanPhone}`;
+      document.getElementById('contact-phone').textContent = data.profile.phone_display;
+      document.getElementById('contact-email').href = `mailto:${data.profile.email}`;
+      document.getElementById('contact-email').textContent = data.profile.email;
+      document.getElementById('contact-linkedin').href = data.profile.linkedin;
+      document.getElementById('contact-linkedin').textContent = data.profile.linkedin_display;
 
-        document.getElementById('contact-email').href = `mailto:${data.profile.email}`;
-        document.getElementById('contact-email').textContent = data.profile.email;
+      // Stats
+      document.getElementById('stats-container').innerHTML = data.stats.map(s => `
+        <div class="border border-slate-200 rounded-xl p-4 bg-white">
+          <div class="text-xl sm:text-2xl font-extrabold text-blue-600">${s.value}</div>
+          <div class="text-xs text-slate-600 mt-1">${s.label}</div>
+        </div>
+      `).join('');
 
-        document.getElementById('contact-linkedin').href = data.profile.linkedin;
-        document.getElementById('contact-linkedin').textContent = data.profile.linkedin_display;
-
-        if (data.profile.cv_url) {
-          const btnCv = document.getElementById('btn-cv');
-          btnCv.href = data.profile.cv_url;
-          btnCv.classList.remove('hidden');
-        }
-
-        // Stats
-        document.getElementById('stats-container').innerHTML = data.stats.map(s => `
-          <div class="glass-card rounded-2xl p-5 shadow-sm">
-            <div class="text-2xl md:text-3xl font-extrabold text-blue-600">${s.value}</div>
-            <div class="text-xs font-medium text-slate-600 mt-1">${s.label}</div>
+      // Experiences
+      document.getElementById('experience-container').innerHTML = data.experiences.map(exp => `
+        <article class="bg-white border border-slate-200 rounded-xl p-5 sm:p-7 grid md:grid-cols-12 gap-6">
+          <div class="md:col-span-4">
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-600">${exp.period}</div>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-1">${exp.org}</h3>
+            <p class="text-sm font-semibold text-slate-600 mt-0.5">${exp.role}</p>
+            ${exp.image ? `<img src="${exp.image}" alt="${exp.org}" class="mt-4 w-full aspect-[4/3] object-cover rounded-lg border border-slate-100" loading="lazy" onerror="this.style.display='none'" />` : ''}
           </div>
-        `).join('');
-
-        // Skills
-        document.getElementById('hard-skills').innerHTML = data.skills.hard.map(sk =>
-          `<span class="px-3 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold border border-blue-100">${sk}</span>`
-        ).join('');
-        document.getElementById('soft-skills').innerHTML = data.skills.soft.map(sk =>
-          `<span class="px-3 py-1.5 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">${sk}</span>`
-        ).join('');
-
-        // Certifications with Auto Status
-        const today = new Date();
-        document.getElementById('certs-container').innerHTML = data.certifications.map(c => {
-          const isExpired = c.expires ? new Date(c.expires) < today : false;
-          const badge = isExpired
-            ? `<span class="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 text-[11px] font-semibold">Kedaluwarsa</span>`
-            : `<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Aktif</span>`;
-          return `
-            <div class="glass-card rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-3">
-                  <span class="text-xs font-semibold text-blue-600">${c.issued_display}</span>
-                  ${badge}
-                </div>
-                <h3 class="font-bold text-slate-900 leading-snug">${c.title}</h3>
-                <p class="text-xs text-slate-500 mt-1">${c.issuer}</p>
-                <p class="text-xs text-slate-600 mt-3">${c.note}</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">
-                <div>ID: <span class="font-mono text-slate-700">${c.credential_id}</span></div>
-                <div>Berlaku s/d: ${c.expires_display}</div>
-              </div>
+          <div class="md:col-span-8 space-y-3 text-sm text-slate-700">
+            <p class="leading-relaxed">${exp.summary}</p>
+            <p class="bg-blue-50 text-blue-900 p-3 rounded-lg text-xs sm:text-sm"><strong>Key Achievement:</strong> ${exp.achievement}</p>
+            <div class="grid sm:grid-cols-2 gap-3 pt-1 text-xs">
+              <div><strong class="text-slate-900 block mb-1">Hard Skills</strong><span class="text-slate-600">${exp.hard_skills.join(', ')}</span></div>
+              <div><strong class="text-slate-900 block mb-1">Soft Skills</strong><span class="text-slate-600">${exp.soft_skills.join(', ')}</span></div>
             </div>
-          `;
-        }).join('');
+          </div>
+        </article>
+      `).join('');
 
-        // Projects & Filters
-        allProjects = data.projects;
-        const categories = ['Semua', ...new Set(allProjects.map(p => p.category))];
-        const filterBox = document.getElementById('project-filters');
-        filterBox.innerHTML = categories.map(cat => `
-          <button onclick="setFilter('${cat}')" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold transition border ${cat === 'Semua' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-600 border-slate-200 hover:border-blue-400'}">
-            ${cat}
-          </button>
-        `).join('');
+      // Certifications
+      const today = new Date();
+      document.getElementById('certs-container').innerHTML = data.certifications.map(c => {
+        const isExpired = c.expires ? new Date(c.expires) < today : false;
+        const badge = isExpired
+          ? `<span class="text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-md">Kedaluwarsa</span>`
+          : `<span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md">Aktif</span>`;
+        const thumb = c.images && c.images.length
+          ? `<img src="${c.images[0]}" alt="${c.title}" class="w-full aspect-[4/3] object-cover rounded-lg border border-slate-100 mb-4" loading="lazy" onerror="this.style.display='none'" />`
+          : '';
+        return `
+          <article class="border border-slate-200 rounded-xl p-5 bg-white flex flex-col justify-between">
+            <div>
+              ${thumb}
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-semibold text-blue-600">${c.issued}</span>
+                ${badge}
+              </div>
+              <h3 class="font-bold text-slate-900 leading-snug">${c.title}</h3>
+              <p class="text-xs text-slate-500 mt-1">${c.issuer}</p>
+              <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">${c.note}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500">
+              <div>ID: <span class="text-slate-700 font-medium">${c.credential_id}</span></div>
+              <div>Berlaku s/d: ${c.expires_display}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
 
-        renderProjects();
-      } catch (err) {
-        console.error('Gagal memuat data.json:', err);
+      // K3 Table
+      allK3 = data.k3_competencies;
+      renderK3Table(allK3);
+      document.getElementById('k3-search').addEventListener('input', (e) => {
+        const q = e.target.value.toLowerCase();
+        renderK3Table(allK3.filter(k => k.name.toLowerCase().includes(q)));
+      });
+
+      // Projects
+      allProjects = data.projects;
+      const cats = ['Semua', ...new Set(allProjects.map(p => p.category))];
+      document.getElementById('project-filters').innerHTML = cats.map(cat => `
+        <button onclick="setFilter('${cat}')" class="filter-btn px-4 py-2 rounded-lg text-xs font-semibold border transition tap-target ${cat === 'Semua' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-600 border-slate-200 hover:border-blue-400'}">
+          ${cat}
+        </button>
+      `).join('');
+      renderProjects();
+    }
+
+    function renderK3Table(rows) {
+      const tbody = document.getElementById('k3-tbody');
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="4" class="px-4 py-6 text-center text-slate-500">Tidak ada kompetensi yang cocok dengan pencarian Anda.</td></tr>`;
+        return;
       }
+      tbody.innerHTML = rows.map(r => `
+        <tr class="hover:bg-slate-50">
+          <td class="px-4 py-3 font-medium text-slate-900">${r.name}</td>
+          <td class="px-4 py-3 whitespace-nowrap">${r.issued}</td>
+          <td class="px-4 py-3 whitespace-nowrap">${r.expires}</td>
+          <td class="px-4 py-3"><span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-xs font-bold">${r.status}</span></td>
+        </tr>
+      `).join('');
     }
 
     function setFilter(cat) {
       activeCategory = cat;
       document.querySelectorAll('.filter-btn').forEach(btn => {
-        const isActive = btn.textContent.trim() === cat;
-        btn.className = `filter-btn px-4 py-1.5 rounded-full text-xs font-semibold transition border ${isActive ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-600 border-slate-200 hover:border-blue-400'}`;
+        const active = btn.textContent.trim() === cat;
+        btn.className = `filter-btn px-4 py-2 rounded-lg text-xs font-semibold border transition tap-target ${active ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-600 border-slate-200 hover:border-blue-400'}`;
       });
       renderProjects();
     }
 
     function renderProjects() {
-      const filtered = activeCategory === 'Semua'
-        ? allProjects
-        : allProjects.filter(p => p.category === activeCategory);
-
-      document.getElementById('projects-container').innerHTML = filtered.map((p, idx) => `
-        <article onclick="openModal(${allProjects.indexOf(p)})" class="glass-card rounded-3xl overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition cursor-pointer flex flex-col">
-          ${p.image
-            ? `<img src="${p.image}" alt="${p.title}" class="w-full h-44 object-cover border-b border-slate-100" />`
-            : `<div class="w-full h-36 bg-gradient-to-br from-blue-600/10 via-sky-400/10 to-slate-100 flex items-end p-5 border-b border-slate-100">
-                 <span class="text-xs font-bold uppercase tracking-wider text-blue-700">${p.category}</span>
-               </div>`
-          }
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
-                <span class="font-semibold text-blue-600">${p.category}</span>
-                <span>${p.year}</span>
+      const list = activeCategory === 'Semua' ? allProjects : allProjects.filter(p => p.category === activeCategory);
+      document.getElementById('projects-container').innerHTML = list.map(p => {
+        const idx = allProjects.indexOf(p);
+        const cover = p.images && p.images.length
+          ? `<img src="${p.images[0]}" alt="${p.title}" class="w-full aspect-[16/10] object-cover border-b border-slate-100" loading="lazy" onerror="this.style.display='none'" />`
+          : `<div class="w-full aspect-[16/10] bg-blue-50 border-b border-slate-100 flex items-end p-4"><span class="text-xs font-bold uppercase tracking-wider text-blue-700">${p.category}</span></div>`;
+        return `
+          <article onclick="openModal(${idx})" class="border border-slate-200 rounded-xl overflow-hidden bg-white hover:border-blue-400 transition cursor-pointer flex flex-col">
+            ${cover}
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs text-slate-500 mb-1.5">
+                  <span class="font-semibold text-blue-600">${p.category}</span>
+                  <span>${p.year}</span>
+                </div>
+                <h3 class="font-bold text-slate-900 leading-snug">${p.title}</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2 line-clamp-3">${p.summary}</p>
               </div>
-              <h3 class="font-bold text-slate-900 text-lg leading-snug">${p.title}</h3>
-              <p class="text-sm text-slate-600 mt-2 line-clamp-3">${p.summary}</p>
+              <div class="mt-4 text-xs font-bold text-blue-600">Buka detail & galeri</div>
             </div>
-            <div class="mt-4 text-xs font-semibold text-blue-600">Lihat Detail →</div>
-          </div>
-        </article>
-      `).join('');
+          </article>
+        `;
+      }).join('');
     }
 
-    function openModal(index) {
-      const p = allProjects[index];
+    function openModal(idx) {
+      const p = allProjects[idx];
       document.getElementById('modal-category').textContent = p.category;
       document.getElementById('modal-title').textContent = p.title;
       document.getElementById('modal-year').textContent = `Tahun: ${p.year}`;
       document.getElementById('modal-summary').textContent = p.summary;
       document.getElementById('modal-details').innerHTML = p.details.map(d => `<li>${d}</li>`).join('');
-
-      const img = document.getElementById('modal-image');
-      if (p.image) {
-        img.src = p.image;
-        img.classList.remove('hidden');
-      } else {
-        img.classList.add('hidden');
-      }
-
+      const gallery = document.getElementById('modal-gallery');
+      gallery.innerHTML = (p.images || []).map(src =>
+        `<img src="${src}" alt="${p.title}" class="w-full aspect-[4/3] object-cover rounded-lg border border-slate-200" loading="lazy" onerror="this.style.display='none'" />`
+      ).join('');
       const modal = document.getElementById('project-modal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -320,6 +395,9 @@
     document.getElementById('close-modal').addEventListener('click', closeModal);
     document.getElementById('project-modal').addEventListener('click', (e) => {
       if (e.target.id === 'project-modal') closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
     });
 
     loadPortfolio();
